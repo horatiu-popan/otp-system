@@ -44,3 +44,14 @@ C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\obj\Debug\net8.0\refint\
 C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\obj\Debug\net8.0\OtpProject.pdb
 C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\obj\Debug\net8.0\OtpProject.genruntimeconfig.cache
 C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\obj\Debug\net8.0\ref\OtpProject.dll
+C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\bin\Debug\net8.0\OtpProject.Tests\bin\Debug\net9.0\appsettings.Development.json
+C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\bin\Debug\net8.0\OtpProject.Tests\bin\Debug\net9.0\appsettings.json
+C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\bin\Debug\net8.0\OtpProject.Tests\bin\Debug\net9.0\OtpProject.deps.json
+C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\bin\Debug\net8.0\OtpProject.Tests\bin\Debug\net9.0\OtpProject.runtimeconfig.json
+C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\bin\Debug\net8.0\OtpProject.Tests\bin\Debug\net9.0\OtpProject.staticwebassets.endpoints.json
+C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\bin\Debug\net8.0\OtpProject.Tests\bin\Debug\net9.0\OtpProject.Tests.deps.json
+C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\bin\Debug\net8.0\OtpProject.Tests\bin\Debug\net9.0\OtpProject.Tests.runtimeconfig.json
+C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\bin\Debug\net8.0\OtpProject.Tests\bin\Debug\net9.0\OtpProject.Tests\obj\OtpProject.Tests.csproj.nuget.dgspec.json
+C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\bin\Debug\net8.0\OtpProject.Tests\bin\Debug\net9.0\OtpProject.Tests\obj\project.assets.json
+C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\bin\Debug\net8.0\OtpProject.Tests\obj\Debug\net9.0\OtpProject.Tests.sourcelink.json
+C:\Jobs\BTCC_technical_challenge\otp-system\otp-backend\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
