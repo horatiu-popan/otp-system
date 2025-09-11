@@ -16,19 +16,27 @@ A secure, user friendly, time-bound **One-Time Password (OTP) system** for a ban
 
 ## Setup & Installation
 
+Clone this GitHub repository with:
+```bash
+git clone https://github.com/horatiu-popan/otp-system.git
+```
+
 ### Backend
 
 ```bash
-cd otp-backend/OtpProject
+cd otp-system/otp-backend
 dotnet restore
 dotnet build
-dotnet run
+dotnet run --launch-profile "https"
 ```
 
 Runs on https://localhost:7000 by default.
 
+If we needed to access the Swagger, we can run the backend in Development mode (this can be done by running from Visual Studio or by setting Development mode as an environment variable). The Swagger is available at https://localhost:7000/swagger/index.html.
+
 ### Frontend
 
+In another Terminal, go to otp-frontend.
 ```bash
 cd otp-frontend
 npm install
@@ -53,7 +61,7 @@ For production, set the environment variable OtpSecretKey that will overwrite th
 ### Testing
 
 ```bash
-cd otp-backend/OtpProject.Tests
+cd otp-backend
 dotnet test
 ```
 
