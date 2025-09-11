@@ -1,0 +1,75 @@
+/* OtpForm.css */
+
+.otp-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+}
+
+.otp-card {
+    background-color: white;
+    padding: 2rem;
+    width: 20vw;
+    max-width: 90%;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.otp-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937; 
+    margin-bottom: 1.5rem;
+}
+
+/* Inputs */
+.otp-input {
+    width: 75%;
+    padding: 0.75rem;
+    margin-bottom: 1.25rem;
+    border-radius: 0.75rem;
+    border: 1px solid #d1d5db;
+    outline: none;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+.otp-input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+/* Buttons */
+.otp-button {
+    width: 50%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border-radius: 0.75rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.generate-btn {
+    background-color: #3b82f6;
+}
+
+.generate-btn:hover {
+    background-color: #2563eb;
+}
+
+.validate-btn {
+    background-color: #10b981;
+}
+
+.validate-btn:hover {
+    background-color: #059669;
+}
