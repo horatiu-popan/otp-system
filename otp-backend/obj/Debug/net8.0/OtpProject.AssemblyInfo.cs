@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OtpProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d17194f522dafc23a57221bee798b7336210f67")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+701be1e3f2cd49511a0af510cc43589687152985")]
 [assembly: System.Reflection.AssemblyProductAttribute("OtpProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OtpProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

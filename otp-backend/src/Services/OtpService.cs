@@ -18,7 +18,6 @@ namespace OtpProject.src.Services
 
         public OtpService(IConfiguration config)
         {
-            Console.WriteLine("Loaded OtpSecretKey: " + config["OtpSecretKey"]);
             _otpExpirySeconds = config.GetValue<int>("OtpExpirySeconds", 30);
             _secretKey = config["OtpSecretKey"];
             if (_secretKey == "DefaultSecretKey123!@#")
